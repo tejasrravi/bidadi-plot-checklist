@@ -14,9 +14,9 @@ Most money lost on plots in this corridor is lost the same way: a token advance 
 
 | File | What it holds |
 |---|---|
-| [`data/verification-links.csv`](data/verification-links.csv) | The official portals, what each one proves, and when each URL was last checked |
-| [`data/emergency-contacts.csv`](data/emergency-contacts.csv) | Police, municipal, health and helpline numbers for the belt, with the source for each |
-| [`data/gbit-villages.csv`](data/gbit-villages.csv) | The nine villages named in GBIT reporting, and what to confirm for each |
+| [`verification-links.csv`](verification-links.csv) | The official portals, what each one proves, and when each URL was last checked |
+| [`emergency-contacts.csv`](emergency-contacts.csv) | Police, municipal, health and helpline numbers for the belt, with the source for each |
+| [`gbit-villages.csv`](gbit-villages.csv) | The nine villages named in GBIT reporting, and what to confirm for each |
 | [`CHECKLIST.md`](CHECKLIST.md) | The printable pre-payment checklist |
 
 ## What this does not cover
