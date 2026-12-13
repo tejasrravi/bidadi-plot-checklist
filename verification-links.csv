@@ -1,0 +1,6 @@
+portal,what_it_proves,url,notes,last_verified
+Bhoomi / Karnataka land records,"RTC (Pahani) for a survey number: recorded cultivator or pattadar, land classification, extent","https://landrecords.karnataka.gov.in/","Pull the RTC yourself. It shows who the revenue record recognises, not who holds a valid sale deed.",2026-12-13
+Kaveri Online Services,"Encumbrance Certificate for a chosen period: every registered transaction against the property","https://kaveri.karnataka.gov.in/landing-page","Order 30 years, not 3 or 10. Undischarged mortgages and old partitions sit in the early years.",2026-12-13
+e-Swathu,"e-Khata: assessed owner, property identifiers, tax status, use classification","https://eswathu.karnataka.gov.in/","A khata is a civic record, not a title document. Check that the name matches the seller and the deed.",2026-12-13
+Karnataka RERA,"Whether a project is registered, and the registration number","https://rera.karnataka.gov.in/","Server can be slow; allow several seconds. 'RERA approved' and 'RERA registered' are different claims.",2026-12-13
+Sub-Registrar office (Bidadi / Ramanagara),"Guidance value for a locality, and whether registration is permitted for a survey number","Visit in person","Registrations inside GBIT-notified survey numbers are refused. Guidance value is a public record and free.",2026-12-13
